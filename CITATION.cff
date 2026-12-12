@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean development and credit prior contributions as listed in ATTRIBUTION.md."
+type: software
+title: "Two fixed colours for prime sums"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/prime-colourings-lean"
+abstract: "A Lean proof that 37 is the least threshold for one fixed partition of the primes into two sets, each representing every integer from that point onward by distinct summands. Developed with OpenAI Codex."
+license: Apache-2.0

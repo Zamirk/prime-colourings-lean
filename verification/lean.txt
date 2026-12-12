@@ -1,0 +1,17 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'PrimeColours.represents_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.bit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.interval_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.all_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.iff_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeColours.disjoint_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bits
+replaying Obstruction
+replaying Construction
+replaying Cutoff
+Kernel replay completed.
